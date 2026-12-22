@@ -1,0 +1,1 @@
+import{g as e,y as t}from"./index-WX3aSHB5.js";import{t as n}from"./Currency-DQB6LvaT.js";import{t as r}from"./hooks-B4r4Ud5T.js";var i=e();function a(){return r()?i.jsx(n,{}):i.jsx(t,{to:`/home`,replace:!0})}export{a as default};
