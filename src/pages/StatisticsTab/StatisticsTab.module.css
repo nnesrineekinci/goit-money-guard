@@ -1,0 +1,28 @@
+.title {
+  margin-bottom: 20px;
+  font-size: 30px;
+  font-weight: 400;
+}
+
+.layout {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.details {
+  flex: 1;
+}
+
+@media (min-width: 1280px) {
+  .layout {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 32px;
+  }
+
+  .layout > :first-child {
+    flex-shrink: 0;
+    width: 336px;
+  }
+}
