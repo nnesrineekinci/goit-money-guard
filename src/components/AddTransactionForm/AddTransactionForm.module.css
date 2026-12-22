@@ -1,0 +1,144 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.row {
+  display: grid;
+  gap: 24px;
+}
+
+.field {
+  display: block;
+}
+
+.input {
+  width: 100%;
+  padding: 10px 8px 12px;
+  font-size: var(--font-size-m);
+  color: var(--color-white);
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--color-border);
+  outline: none;
+}
+
+.input option {
+  color: var(--color-text-dark);
+}
+
+.input::placeholder {
+  color: var(--color-text-muted);
+}
+
+.error {
+  display: block;
+  margin-top: 4px;
+  font-size: 12px;
+  color: var(--color-accent);
+}
+
+.switch {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.label,
+.activeIncome,
+.activeExpense {
+  font-weight: 400;
+}
+
+.label {
+  color: var(--color-text-muted);
+}
+
+.activeIncome {
+  color: var(--color-income);
+  font-weight: 600;
+}
+
+.activeExpense {
+  color: var(--color-expense);
+  font-weight: 600;
+}
+
+.toggle {
+  position: relative;
+  width: 80px;
+  height: 40px;
+  padding: 0;
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  border-radius: 20px;
+}
+
+.knob {
+  position: absolute;
+  top: -2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  font-size: 28px;
+  color: var(--color-white);
+  border-radius: 50%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  transition: left var(--transition), background var(--transition);
+}
+
+.knobIncome {
+  left: -2px;
+  background: var(--color-income);
+}
+
+.knobExpense {
+  left: 38px;
+  background: var(--color-expense);
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.primary,
+.secondary {
+  width: 100%;
+  max-width: 300px;
+  padding: 13px;
+  font-size: 18px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  border: none;
+  border-radius: 16px;
+  transition: transform var(--transition);
+}
+
+.primary {
+  color: var(--color-white);
+  background: var(--gradient-button);
+}
+
+.secondary {
+  color: #4a2a8f;
+  background: var(--color-white);
+}
+
+.primary:hover,
+.secondary:hover {
+  transform: translateY(-2px);
+}
+
+@media (min-width: 768px) {
+  .row {
+    grid-template-columns: 1fr 1fr;
+  }
+}

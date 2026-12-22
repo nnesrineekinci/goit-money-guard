@@ -1,0 +1,95 @@
+.row td {
+  padding: 14px 10px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.center {
+  text-align: center;
+}
+
+.comment {
+  max-width: 200px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sum {
+  font-weight: 600;
+  text-align: right;
+}
+
+.income {
+  color: var(--color-income);
+}
+
+.expense {
+  color: var(--color-expense);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.edit,
+.delete {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: var(--color-text-muted);
+  background: none;
+  border: none;
+  transition: color var(--transition);
+}
+
+.edit:hover {
+  color: var(--color-white);
+}
+
+.delete {
+  padding: 4px 12px;
+  color: var(--color-white);
+  background: var(--gradient-button);
+  border-radius: 18px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 12px 20px 16px;
+  background: var(--color-bg-card);
+  border-left: 5px solid;
+  border-radius: var(--radius-s);
+}
+
+.cardIncome {
+  border-left-color: var(--color-income);
+}
+
+.cardExpense {
+  border-left-color: var(--color-expense);
+}
+
+.list {
+  margin: 0;
+}
+
+.list div {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.list dt {
+  font-weight: 600;
+}
+
+.list dd {
+  margin: 0;
+}
