@@ -1,0 +1,40 @@
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+
+.question {
+  margin-bottom: 12px;
+  font-size: 16px;
+  text-align: center;
+}
+
+.primary,
+.secondary {
+  width: 100%;
+  max-width: 300px;
+  padding: 13px;
+  font-size: 18px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  border: none;
+  border-radius: 16px;
+  transition: transform var(--transition);
+}
+
+.primary {
+  color: var(--color-white);
+  background: var(--gradient-button);
+}
+
+.secondary {
+  color: #4a2a8f;
+  background: var(--color-white);
+}
+
+.primary:hover,
+.secondary:hover {
+  transform: translateY(-2px);
+}
