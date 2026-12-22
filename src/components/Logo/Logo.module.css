@@ -1,0 +1,30 @@
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.icon {
+  width: 22px;
+  height: auto;
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 400;
+  color: var(--color-white);
+}
+
+.l {
+  flex-direction: column;
+  gap: 8px;
+}
+
+.l .icon {
+  width: 28px;
+  height: auto;
+}
+
+.l .title {
+  font-size: 24px;
+}
